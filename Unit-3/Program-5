@@ -1,1 +1,22 @@
+Arguments, Returns a Value//
 
+#include <stdio.h>
+
+float area(float base, float height)
+{
+    return 0.5 * base * height;
+}
+
+int main()
+{
+    float b, h, result;
+
+    printf("Enter base and height: ");
+    scanf("%f %f", &b, &h);
+
+    result = area(b, h);
+
+    printf("Area = %.2f", result);
+
+    return 0;
+}
